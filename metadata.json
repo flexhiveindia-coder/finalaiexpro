@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Aiexpro - AI Financial Assistant",
+  "description": "Aiexpro is a complete, end-to-end financial management platform that combines powerful core tools with an extensive suite of AI features, all wrapped in a stunning, modern, and highly interactive user interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
